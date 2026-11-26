@@ -1,0 +1,6 @@
+=== IP ADDRESS ===
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             192.168.10.10/24 
+=== MAC ADDRESS ===
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+enp0s3           UP             08:00:27:3b:a3:e6 <BROADCAST,MULTICAST,UP,LOWER_UP> 
