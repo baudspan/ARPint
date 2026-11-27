@@ -1,0 +1,97 @@
+config,r2_mode,r3_threshold,r3_window_s,r4_window_s,scenario_id,class,scenario,capture,r4_in_scope,arp_packets,R1_alerts,R2_alerts,R3_alerts,R4_alerts,R4_rules,outcome
+E1,R2-basic,3,1.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E1,R2-basic,3,1.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E1,R2-basic,3,1.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E1,R2-basic,3,1.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E1,R2-basic,3,1.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E1,R2-basic,3,1.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E1,R2-basic,3,1.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,1,1,R2;R3,OUT_OF_SCOPE
+E1,R2-basic,3,1.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E1,R2-exempt,3,1.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E1,R2-exempt,3,1.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E1,R2-exempt,3,1.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E1,R2-exempt,3,1.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E1,R2-exempt,3,1.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E1,R2-exempt,3,1.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E1,R2-exempt,3,1.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,1,1,R2;R3,OUT_OF_SCOPE
+E1,R2-exempt,3,1.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E2,R2-basic,5,1.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E2,R2-basic,5,1.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E2,R2-basic,5,1.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E2,R2-basic,5,1.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E2,R2-basic,5,1.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E2,R2-basic,5,1.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E2,R2-basic,5,1.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,3,1,R2;R3,OUT_OF_SCOPE
+E2,R2-basic,5,1.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E2,R2-exempt,5,1.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E2,R2-exempt,5,1.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E2,R2-exempt,5,1.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E2,R2-exempt,5,1.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E2,R2-exempt,5,1.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E2,R2-exempt,5,1.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E2,R2-exempt,5,1.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,3,1,R2;R3,OUT_OF_SCOPE
+E2,R2-exempt,5,1.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E3,R2-basic,5,2.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E3,R2-basic,5,2.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E3,R2-basic,5,2.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E3,R2-basic,5,2.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E3,R2-basic,5,2.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E3,R2-basic,5,2.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E3,R2-basic,5,2.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,1,1,R2;R3,OUT_OF_SCOPE
+E3,R2-basic,5,2.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E3,R2-exempt,5,2.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E3,R2-exempt,5,2.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E3,R2-exempt,5,2.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E3,R2-exempt,5,2.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E3,R2-exempt,5,2.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E3,R2-exempt,5,2.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E3,R2-exempt,5,2.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,1,1,R2;R3,OUT_OF_SCOPE
+E3,R2-exempt,5,2.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E4,R2-basic,5,5.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E4,R2-basic,5,5.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E4,R2-basic,5,5.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E4,R2-basic,5,5.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E4,R2-basic,5,5.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E4,R2-basic,5,5.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E4,R2-basic,5,5.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,1,1,R2;R3,OUT_OF_SCOPE
+E4,R2-basic,5,5.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E4,R2-exempt,5,5.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E4,R2-exempt,5,5.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E4,R2-exempt,5,5.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E4,R2-exempt,5,5.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E4,R2-exempt,5,5.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E4,R2-exempt,5,5.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E4,R2-exempt,5,5.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,1,1,R2;R3,OUT_OF_SCOPE
+E4,R2-exempt,5,5.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E5,R2-basic,10,2.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E5,R2-basic,10,2.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E5,R2-basic,10,2.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E5,R2-basic,10,2.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E5,R2-basic,10,2.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E5,R2-basic,10,2.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E5,R2-basic,10,2.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,3,1,R2;R3,OUT_OF_SCOPE
+E5,R2-basic,10,2.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E5,R2-exempt,10,2.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E5,R2-exempt,10,2.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E5,R2-exempt,10,2.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E5,R2-exempt,10,2.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E5,R2-exempt,10,2.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E5,R2-exempt,10,2.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E5,R2-exempt,10,2.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,3,1,R2;R3,OUT_OF_SCOPE
+E5,R2-exempt,10,2.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E6,R2-basic,10,5.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E6,R2-basic,10,5.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E6,R2-basic,10,5.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E6,R2-basic,10,5.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E6,R2-basic,10,5.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E6,R2-basic,10,5.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E6,R2-basic,10,5.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,1,1,R2;R3,OUT_OF_SCOPE
+E6,R2-basic,10,5.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
+E6,R2-exempt,10,5.0,5.0,B1,benign,normal pings,B1.pcap,True,8,0,0,0,0,,TN
+E6,R2-exempt,10,5.0,5.0,B2,benign,repeated pings from Peer,B2.pcap,True,12,0,0,0,0,,TN
+E6,R2-exempt,10,5.0,5.0,B3,benign,gratuitous ARP from Kali,B3.pcap,True,11,0,0,0,0,,TN
+E6,R2-exempt,10,5.0,5.0,B4,benign,legitimate Peer MAC change,B4.pcap,True,16,1,0,0,0,,TN
+E6,R2-exempt,10,5.0,5.0,A1,abnormal,mapping conflict,A1.pcap,False,18,1,0,0,0,,OUT_OF_SCOPE
+E6,R2-exempt,10,5.0,5.0,A2,abnormal,unsolicited replies,A2.pcap,False,13,0,5,0,0,,OUT_OF_SCOPE
+E6,R2-exempt,10,5.0,5.0,A3,abnormal,high reply frequency,A3.pcap,False,108,0,100,1,1,R2;R3,OUT_OF_SCOPE
+E6,R2-exempt,10,5.0,5.0,A4,abnormal,conflicting mapping at high frequency,A4.pcap,True,108,1,100,1,1,R1;R2,TP
