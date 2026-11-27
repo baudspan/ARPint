@@ -11,7 +11,7 @@ No packages are required. `src/pcap_loader.py` reads the supplied classic-PCAP f
 ## Folder layout
 
 ```
-ARP_Member3_R3_R4/
+.
 ├── src/       # R3, R4, and the R1/R2 compatibility adapters
 ├── scripts/   # corpus experiment runners
 ├── tests/     # unit and corpus regression tests
