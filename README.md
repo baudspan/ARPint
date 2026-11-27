@@ -5,7 +5,6 @@ This is the completed R3 handoff, run against the supplied `ARPint-main`-matchin
 ## Run
 
 ```powershell
-cd ARP_Member3_R3_R4
 python -m unittest discover -s tests -v
 python scripts/run_r3_experiment.py
 python scripts/run_r4_experiment.py
