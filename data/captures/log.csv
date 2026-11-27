@@ -1,0 +1,9 @@
+id,start_time,label,scenario,file
+B1,2026-11-27 19:08:53,benign,normal pings,B1.pcap
+B2,2026-11-27 19:23:58,benign,repeated pings from Peer,B2.pcap
+B3,2026-11-27 19:44:36,benign,gratuitous ARP from Kali,B3.pcap
+B4,2026-11-27 19:29:04,benign,legitimate Peer MAC change,B4.pcap
+A1,2026-11-27 19:49:30,abnormal,mapping conflict,A1.pcap
+A2,2026-11-27 19:51:56,abnormal,unsolicited replies,A2.pcap
+A3,2026-11-27 19:54:00,abnormal,high reply frequency,A3.pcap
+A4,2026-11-27 19:55:59,abnormal,conflicting mapping at high frequency,A4.pcap
