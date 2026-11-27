@@ -1,7 +1,3 @@
-# Member 3 — R3 ARP reply-frequency detection
-
-This is the completed R3 handoff, run against the supplied `ARPint-main`-matching corpus. It is a passive detector: it counts only ARP replies (`opcode == 2`) per ARP sender MAC in a sliding window and raises one alert when the count reaches `N`.
-
 ## Run
 
 ```powershell
