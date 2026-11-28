@@ -1,0 +1,9 @@
+run_id,scenario_id,class,scenario,capture,pcap_path,log_start_time,total_arp_packets,event_packets,event_start_ts,event_end_ts,event_duration_s,signature_rule
+B1_01,B1,benign,normal pings,B1.pcap,data/captures/benign/B1.pcap,2026-11-27 19:08:53,8,8,1795786733.766828,1795786764.869738,31.102910,all_normal_arp_packets
+B2_01,B2,benign,repeated pings from Peer,B2.pcap,data/captures/benign/B2.pcap,2026-11-27 19:23:58,12,12,1795787638.457932,1795787668.943019,30.485087,all_normal_arp_packets
+B3_01,B3,benign,gratuitous ARP from Kali,B3.pcap,data/captures/benign/B3.pcap,2026-11-27 19:44:36,11,3,1795788917.955086,1795788922.003971,4.048885,gratuitous_arp_src_eq_dst
+B4_01,B4,benign,legitimate Peer MAC change,B4.pcap,data/captures/benign/B4.pcap,2026-11-27 19:29:04,16,6,1795788061.847105,1795788082.203021,20.355916,legit_mac_change_192.168.10.20
+A1_01,A1,abnormal,mapping conflict,A1.pcap,data/captures/abnormal/A1.pcap,2026-11-27 19:49:30,18,5,1795789199.188892,1795789207.327314,8.138422,spoofed_mac_for_192.168.10.20
+A2_01,A2,abnormal,unsolicited replies,A2.pcap,data/captures/abnormal/A2.pcap,2026-11-27 19:51:56,13,5,1795789356.959533,1795789365.045474,8.085941,unsolicited_arp_replies_from_192.168.10.30
+A3_01,A3,abnormal,high reply frequency,A3.pcap,data/captures/abnormal/A3.pcap,2026-11-27 19:54:00,108,100,1795789484.986806,1795789501.762383,16.775577,unsolicited_arp_replies_from_192.168.10.30
+A4_01,A4,abnormal,conflicting mapping at high frequency,A4.pcap,data/captures/abnormal/A4.pcap,2026-11-27 19:55:59,108,100,1795789594.951720,1795789607.721602,12.769882,high_freq_spoofed_replies_for_192.168.10.20
