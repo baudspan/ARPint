@@ -1,15 +1,3 @@
-"""Member 4 Visualization Module (src/visualizer.py).
-
-Reads Member 4 evaluation CSVs from results/ and saves 6 standalone
-300-DPI PNG figures into results/figures/ using Seaborn and Matplotlib:
-  1. fig1_rule_performance.png     (Qualitative: tab10)
-  2. fig2_detection_latency.png    (Qualitative: Paired)
-  3. fig3_threshold_latency.png    (Qualitative: tab20c — kept unchanged)
-  4. fig4_threshold_raw_alerts.png (Qualitative: Set2)
-  5. fig5_outcome_matrix.png       (Diverging: coolwarm)
-  6. fig6_cofire_counts.png        (Qualitative: tab20)
-"""
-
 from pathlib import Path
 import numpy as np
 import pandas as pd
